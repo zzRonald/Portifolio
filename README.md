@@ -103,47 +103,6 @@ portfolio-ronald/
 
 Seu portfólio estará disponível em: `https://seu-username.vercel.app`
 
-### Opção 2: Netlify
-
-**Netlify** também oferece hospedagem gratuita com deploy contínuo.
-
-1. **Acesse o Netlify**: [netlify.com](https://netlify.com)
-2. **Clique em "New site from Git"**
-3. **Conecte seu repositório GitHub**
-4. **Configure as seguintes variáveis**:
-   - **Build command**: `npm run build`
-   - **Publish directory**: `dist`
-5. **Clique em "Deploy site"**
-
-Seu portfólio estará disponível em: `https://seu-site.netlify.app`
-
-### Opção 3: GitHub Pages
-
-Se preferir usar GitHub Pages:
-
-1. **Edite o arquivo `vite.config.ts`** e adicione:
-   ```typescript
-   export default defineConfig({
-     base: '/portfolio-ronald/',
-     // ... resto da configuração
-   })
-   ```
-
-2. **Instale o `gh-pages`**:
-   ```bash
-   npm install --save-dev gh-pages
-   ```
-
-3. **Adicione scripts ao `package.json`**:
-   ```json
-   "scripts": {
-     "deploy": "npm run build && gh-pages -d dist"
-   }
-   ```
-
-4. **Execute o deploy**:
-   ```bash
-   npm run deploy
    ```
 
 ## 📤 Publicar no GitHub
